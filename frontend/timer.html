@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Timer | DailyTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <script src="js/timer.js" defer></script>
+</head>
+<body class="workspace-page">
+
+    <aside class="workspace-sidebar">
+        <h2>DailyTrack</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="planner.html">Daily Planner</a>
+            <a href="timer.html" class="active">Focus Timer</a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="workspace-content">
+
+        <header class="workspace-header">
+            <h1>Focus Timer</h1>
+            <p>Track the actual time you spend on your activities.</p>
+        </header>
+
+        <section class="timer-card">
+
+            <h2 id="timerTitle">Ready to Focus?</h2>
+
+            <div id="timerDisplay">00:00:00</div>
+
+            <div class="timer-form">
+                <input
+                    type="text"
+                    id="sessionTitle"
+                    placeholder="What are you working on?"
+                >
+
+                <select id="taskSelect">
+                    <option value="">No linked task</option>
+                </select>
+            </div>
+
+            <div class="timer-controls">
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn" disabled>Pause</button>
+                <button id="resumeBtn" disabled>Resume</button>
+                <button id="stopBtn" disabled>Stop</button>
+            </div>
+
+            <p id="timerMessage"></p>
+
+        </section>
+
+        <section class="session-section">
+            <h2>Recent Focus Sessions</h2>
+            <div id="sessionList"></div>
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner | DailyTrack</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+
+    <script src="js/planner.js" defer></script>
+</head>
+<body class="workspace-page">
+
+    <aside class="workspace-sidebar">
+        <h2>DailyTrack</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="planner.html" class="active">Daily Planner</a>
+            <a href="timer.html">Focus Timer</a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="workspace-content">
+
+        <header class="workspace-header">
+            <h1>Daily Planner</h1>
+            <p>Plan your day at your own pace.</p>
+        </header>
+
+        <section class="content-panel">
+            <h2>Create Your Schedule</h2>
+
+            <form id="plannerForm">
+
+                <input type="text" id="title"
+                    placeholder="Activity title" required>
+
+                <input type="text" id="description"
+                    placeholder="Description (optional)">
+
+                <div class="field"><label for="date">Select Date</label>
+                <input type="date" id="date" required></div>
+
+                <div class="field"><label for="startTime">Start Time</label>
+                <input type="time" id="startTime" required></div>
+
+                <div class="field"><label for="endTime">End Time</label>
+                <input type="time" id="endTime" required></div>
+
+                <div class="field"><label for="task">Link an existing task (optional)</label>
+                <select id="task">
+                    <option value="">No linked task</option>
+                </select></div>
+
+                <div class="form-actions">
+                <button type="submit" id="submitBtn">
+                    Add Schedule
+                </button>
+
+                <button type="button" id="cancelEditBtn" class="button-muted" hidden>
+                    Cancel Edit
+                </button>
+                </div>
+
+            </form>
+        </section>
+
+        <p id="message" role="status"></p>
+
+        <section class="content-panel">
+            <h2>My Daily Schedule</h2>
+
+            <label for="selectedDate">View schedule for:</label>
+            <input type="date" id="selectedDate">
+
+            <div id="scheduleList"></div>
+        </section>
+
+    </main>
+
+</body>
+</html>

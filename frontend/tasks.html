@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | DailyTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <script src="js/tasks.js" defer></script>
+</head>
+<body class="workspace-page">
+    <aside class="workspace-sidebar">
+        <h2>DailyTrack</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="tasks.html" class="active">My Tasks</a>
+            <a href="planner.html">Daily Planner</a>
+            <a href="timer.html">Focus Timer</a>
+        </nav>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="workspace-content">
+        <header class="workspace-header">
+            <div>
+                <h1>Task Management</h1>
+                <p>Create, organize and complete your tasks.</p>
+            </div>
+            <a class="secondary-link" href="dashboard.html">Back to Dashboard</a>
+        </header>
+
+        <section class="content-panel" id="taskFormSection">
+            <div class="section-heading">
+                <div>
+                    <h2 id="formHeading">Create a Task</h2>
+                    <p>Add a task and set its priority and deadline.</p>
+                </div>
+            </div>
+
+            <form id="taskForm" class="data-form">
+                <input type="text" id="title" placeholder="Task title" maxlength="120" required>
+                <input type="text" id="description" placeholder="Description (optional)">
+                <select id="category">
+                    <option value="Study">Study</option>
+                    <option value="Coding">Coding</option>
+                    <option value="Personal">Personal</option>
+                    <option value="General" selected>General</option>
+                </select>
+                <select id="priority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+                <div class="field"><label class="field-label" for="deadline">Deadline (optional)</label>
+                <input type="date" id="deadline"></div>
+                <div class="field"><label class="field-label" for="estimatedDuration">Estimated duration (minutes)</label>
+                <input type="number" id="estimatedDuration" min="1" max="1440" value="30" required></div>
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn">Add Task</button>
+                    <button type="button" id="cancelEditBtn" class="button-muted" hidden>Cancel Edit</button>
+                </div>
+            </form>
+            <p id="message" class="message" role="status"></p>
+        </section>
+
+        <section class="content-panel" id="taskListSection">
+            <div class="section-heading task-list-heading">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p id="taskCount">All your tasks in one place.</p>
+                </div>
+                <label class="filter-control">
+                    <span>Filter by status</span>
+                    <select id="statusFilter">
+                        <option value="All">All Tasks</option>
+                        <option value="Pending">Pending</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </label>
+            </div>
+            <div id="taskList" class="task-grid"></div>
+        </section>
+    </main>
+</body>
+</html>

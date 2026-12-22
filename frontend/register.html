@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | DailyTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+</head>
+<body class="auth-page">
+    <main class="auth-card">
+        <h1>Create Account</h1>
+        <p>Set up your account and start organizing your day.</p>
+        <form id="registerForm">
+            <input type="text" id="username" placeholder="Username" autocomplete="username" minlength="2" maxlength="40" required>
+            <input type="email" id="email" placeholder="Email address" autocomplete="email" required>
+            <input type="password" id="password" placeholder="Password (minimum 8 characters)" autocomplete="new-password" minlength="8" required>
+            <button type="submit">Register</button>
+        </form>
+        <p id="message" role="status"></p>
+        <p class="auth-footer">Already have an account? <a href="login.html">Login</a></p>
+    </main>
+</body>
+</html>

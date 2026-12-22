@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | DailyTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+</head>
+<body class="auth-page">
+    <main class="auth-card">
+        <h1>Welcome Back</h1>
+        <p>Log in to continue tracking your daily progress.</p>
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Email address" autocomplete="email" required>
+            <input type="password" id="password" placeholder="Password" autocomplete="current-password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p id="message" role="status"></p>
+        <p class="auth-footer">Don't have an account? <a href="register.html">Create one</a></p>
+    </main>
+</body>
+</html>

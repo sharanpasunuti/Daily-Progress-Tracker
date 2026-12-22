@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | DailyTrack</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/dashboard.js" defer></script>
+</head>
+<body class="dashboard-page">
+    <aside class="sidebar">
+        <h2 class="logo">DailyTrack</h2>
+        <nav>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="planner.html">Daily Planner</a>
+            <a href="timer.html">Focus Timer</a>
+        </nav>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-header">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Your productivity at a glance.</p>
+            </div>
+        </header>
+
+        <section class="welcome-card">
+            <h2 id="welcome">Welcome back!</h2>
+            <p>Organize your day, manage your tasks and make consistent progress.</p>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Quick Access</h2>
+            <div class="dashboard-grid quick-grid">
+                <a href="tasks.html?status=All#taskList" class="dashboard-card">
+                    <div class="card-icon">✓</div>
+                    <h3>Task Management</h3>
+                    <p>Create, update and track your daily tasks.</p>
+                    <span>Manage Tasks →</span>
+                </a>
+                <a href="planner.html" class="dashboard-card">
+                    <div class="card-icon">◷</div>
+                    <h3>Daily Planner</h3>
+                    <p>Organize your activities and daily schedule.</p>
+                    <span>Open Planner →</span>
+                </a>
+                <a href="timer.html" class="dashboard-card">
+                    <div class="card-icon">◉</div>
+                    <h3>Focus Timer</h3>
+                    <p>Track the actual time spent on your activities.</p>
+                    <span>Start Focusing →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Progress Overview</h2>
+                    <p>Live summary of your tasks and focus sessions.</p>
+                </div>
+            </div>
+
+            <div class="dashboard-grid metrics-grid">
+                <a href="tasks.html?status=All#taskList" class="dashboard-card metric-card">
+                    <span class="metric-label">Total Tasks</span>
+                    <strong id="totalTasks">0</strong>
+                    <span>View all tasks →</span>
+                </a>
+                <a href="tasks.html?status=Completed#taskList" class="dashboard-card metric-card">
+                    <span class="metric-label">Completed Tasks</span>
+                    <strong id="completedTasks">0</strong>
+                    <span>View completed →</span>
+                </a>
+                <a href="tasks.html?status=Pending#taskList" class="dashboard-card metric-card">
+                    <span class="metric-label">Pending Tasks</span>
+                    <strong id="pendingTasks">0</strong>
+                    <span>View pending →</span>
+                </a>
+                <a href="tasks.html?status=In%20Progress#taskList" class="dashboard-card metric-card">
+                    <span class="metric-label">In Progress</span>
+                    <strong id="inProgressTasks">0</strong>
+                    <span>View in progress →</span>
+                </a>
+                <div class="dashboard-card metric-card">
+                    <span class="metric-label">Completion Rate</span>
+                    <strong id="completionPercentage">0%</strong>
+                    <span>Completed / Total tasks</span>
+                </div>
+                <a href="timer.html" class="dashboard-card metric-card">
+                    <span class="metric-label">Total Focus Time</span>
+                    <strong id="focusTime">0h 0m</strong>
+                    <span>View focus sessions →</span>
+                </a>
+            </div>
+            <p id="analyticsMessage" class="message" role="status"></p>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Recommended Next Tasks</h2>
+                    <p>Ranked by your selected priority and deadline urgency.</p>
+                </div>
+                <a href="tasks.html?status=All#taskList" class="text-link">Manage tasks →</a>
+            </div>
+            <div id="priorityList" class="priority-list">
+                <div class="empty-state">Loading recommendations...</div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
